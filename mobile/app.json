@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "KAIROS",
+    "slug": "kairos",
+    "version": "1.0.0",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/icon.png",
+    "ios": { "bundleIdentifier": "com.kairos.storefront" },
+    "android": { "package": "com.kairos.storefront" }
+  }
+}
